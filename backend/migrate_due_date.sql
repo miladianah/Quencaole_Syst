@@ -1,0 +1,3 @@
+-- Change due_date from DATE to DATETIME to support time
+ALTER TABLE sales MODIFY COLUMN due_date DATETIME DEFAULT NULL;
+ALTER TABLE debts MODIFY COLUMN due_date DATETIME DEFAULT NULL;
